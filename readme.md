@@ -17,3 +17,5 @@ git pull → Gets new changes from remote and merges them into your current bran
 
 git bash
 git hub
+git
+git
