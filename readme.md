@@ -16,3 +16,4 @@ git fork → Makes your own copy of someone else’s GitHub repo (under your acc
 git pull → Gets new changes from remote and merges them into your current branch.
 
 git bash
+git hub
