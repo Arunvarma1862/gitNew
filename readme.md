@@ -14,3 +14,6 @@ Creates a new local Git repo inside your project folder.
 git clone → Copies a remote repo to your local machine.
 git fork → Makes your own copy of someone else’s GitHub repo (under your account).
 git pull → Gets new changes from remote and merges them into your current branch.
+
+git
+git
